@@ -1,0 +1,31 @@
+ollama (developed by meta) response:
+
+Resume Summary:
+
+Here are 7 bullet points summarizing Manoj Mangipudi's resume:
+
+• **Data Scientist with expertise in time series forecasting and sequential modeling**: With over 3 years of experience using LSTM and encoder-decoder networks, Manoj has developed scalable data pipelines for complex engineering problems.
+
+• **Skills in programming languages, machine learning, and data engineering**: Proficient in Python, SQL, shell scripting, R, MATLAB, TensorFlow, PyTorch, Scikit-learn, and Apache Spark, among others. Strong background in machine learning, deep learning, and data engineering.
+
+• **Experience in AI research engineer at the Scientific Computing Center (SCC) at KIT**: Developed ML models for real-time vehicle emissions prediction using deep learning, achieving over 90% accuracy in multi-step emission forecasting.
+
+• **Master's degree in Chemical & Energy Engineering from Otto-von-Guericke University**: Completed coursework in machine learning in chemical engineering, design of experiments, statistics, and computational fluid dynamics.
+
+• **Research experience in predicting molecular EHS properties using Gaussian Processes**: Developed robust models for molecular property prediction with statistical benchmarking and domain validation.
+
+• **Professional development through various courses and projects**: Participated in MLOps and Data Engineering Bootcamp, Advanced Generative AI Projects course, and support projects like Bayesian Optimization for Multi-Objective Optimization of an Organic Rankine System. 
+
+• **Collaboration and communication skills**: Fluent in German and English, with experience in customer presentations, technical exchanges, collaboration with industrial partners, and participation in seminars and workshops.
+
+OpenAI response:
+
+Resume Summary:
+- Data Scientist with over 3 years of experience specializing in time series forecasting and sequential modeling using LSTM and encoder-decoder networks, with a focus on actionable insights from sensor and simulation data.
+- Proficient in programming languages including Python, SQL, R, and MATLAB, with expertise in machine learning techniques such as LSTM, GRU, and Gaussian processes.
+- Experienced in building scalable data pipelines and ETL processes using tools like Apache Spark, Pandas, and Docker, and skilled in deploying models on HPC clusters.
+- Developed real-time vehicle emissions prediction models achieving over 90% accuracy, processing over 10 million sensor data points, and automating large-scale training workflows.
+- Completed a Master Thesis on predicting molecular EHS properties using Gaussian Processes, benchmarking against QSAR and GNN models, and implementing model reliability assessments.
+- Ongoing professional development in MLOps and data engineering, focusing on end-to-end ML pipeline development, CI/CD automation, and deploying models using AWS SageMaker.
+- Engaged in interdisciplinary collaborations at the Karlsruhe Institute of Technology, participating in seminars and workshops to enhance knowledge in data science and applied mathematics.
+
